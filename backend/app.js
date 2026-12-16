@@ -219,6 +219,7 @@ app.use((req, res, next) => {
   res.status(404).json({ message: "404 - Not Found" });
 });
 
-app.listen(3000, () => {
-  console.log("Servidor do Afterlife Bistro a correr em http://localhost:3000");
+const PORT = process.env.PORT || 3000;
+app.listen(PORT, () => {
+  console.log(`Servidor do Afterlife Bistro a correr na porta ${PORT}`);
 });
