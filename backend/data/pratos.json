@@ -1,0 +1,82 @@
+[
+  {
+    "id": "p1",
+    "name": "Dedos de Bruxa",
+    "category": "entradas",
+    "description": "Falanges estaladiças arrancadas diretamente da cozinha da bruxa, com unhas de amêndoa torrada e mergulhadas em sangue de frutos vermelhos.",
+    "price": 6.5,
+    "image": "Dedos de Bruxa.png"
+  },
+  {
+    "id": "p3",
+    "name": "Sopa de Minhoca de Gelatina",
+    "category": "entradas",
+    "description": "Caldo fumegante de pântano radioativo onde nadam larvas translúcidas prontas a escorregar pela garganta.",
+    "price": 7,
+    "image": "Sopa de minhoca de gelatina.png"
+  },
+  {
+    "id": "p4",
+    "name": "Witch Finger Cookies",
+    "category": "entradas",
+    "description": "Biscoitos amanteigados em forma de garras retorcidas, assados nas chamas do submundo com um toque macabro de baunilha e canela.",
+    "price": 5,
+    "image": "witch finger cookies.png"
+  },
+  {
+    "id": "p5",
+    "name": "Hambúrguer Sandworm",
+    "category": "prato principal",
+    "description": "Um temível Verme da Areia de Saturno às riscas pretas e brancas, aprisionado num pão de carvão ativado com queijo derretido e batatas das trevas.",
+    "price": 15.5,
+    "image": "hamburguer -sandworm-.png"
+  },
+  {
+    "id": "p6",
+    "name": "Massa Netherworld",
+    "category": "prato principal",
+    "description": "Esparguete negro tingido com tinta de criaturas abissais do Limbo, envolvido em molho vermelho sangue e ervas sombrias.",
+    "price": 14,
+    "image": "Massa -Netherworld-.png"
+  },
+  {
+    "id": "p7",
+    "name": "Banana Boat com Day-O",
+    "category": "sobremesas",
+    "description": "Três bolas de gelado assombrado sobre banana caramelizada, tão possessas que te vão obrigar a dançar Day-O em cima da mesa.",
+    "price": 8.5,
+    "image": "Banana Boat com Day-O.png"
+  },
+  {
+    "id": "p8",
+    "name": "Bolo Shrunken Head",
+    "category": "sobremesas",
+    "description": "Bolo de chocolate negro esculpido à imagem da cabeça encolhida do Bob da Sala de Espera, recheado com ganache densa de cacau.",
+    "price": 9,
+    "image": "Bolo -shrunken head-.png"
+  },
+  {
+    "id": "p9",
+    "name": "Pudim Recém-Falecido",
+    "category": "sobremesas",
+    "description": "Pudim pálido e tremeluzente como um fantasma, afogado numa calda espessa de sangue de framboesa.",
+    "price": 7.5,
+    "image": "pudim -recém-falecido-.png"
+  },
+  {
+    "id": "p1797376466889",
+    "name": "Pizza de Sala de Espera",
+    "category": "prato principal",
+    "description": "Pizza com fatias numeradas, para quem tem de esperar a sua vez no Netherworld",
+    "price": 11,
+    "image": "1797376466860-pizza.png"
+  },
+  {
+    "id": "p1797376643377",
+    "name": "Lasanha do Outro Lado",
+    "category": "prato principal",
+    "description": "Lasanha negra com tinta de choco e molho de tomate, em camadas \"dos dois mundos\"",
+    "price": 14,
+    "image": "1797376643360-lasanha.png"
+  }
+]

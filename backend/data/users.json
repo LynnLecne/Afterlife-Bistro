@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Beetlejuice",
+    "email": "beetlejuice@afterlife.com",
+    "password": "a665a45920422f9d417e4867efdc4fb8a04a1f3fff1fa07e998e86f7f7a27ae3",
+    "role": "gestor"
+  },
+  {
+    "name": "Bob Shrunken Head",
+    "email": "bob.shrunkenhead@afterlife.com",
+    "password": "a665a45920422f9d417e4867efdc4fb8a04a1f3fff1fa07e998e86f7f7a27ae3",
+    "role": "cozinha"
+  },
+  {
+    "name": "Lydia Deetz",
+    "email": "lydia.deetz@afterlife.com",
+    "password": "a665a45920422f9d417e4867efdc4fb8a04a1f3fff1fa07e998e86f7f7a27ae3",
+    "role": "consumidor"
+  },
+  {
+    "name": "admin",
+    "email": "admin@afterlife.com",
+    "password": "a665a45920422f9d417e4867efdc4fb8a04a1f3fff1fa07e998e86f7f7a27ae3",
+    "role": "gestor"
+  },
+  {
+    "name": "cozinha",
+    "email": "cozinha@afterlife.com",
+    "password": "a665a45920422f9d417e4867efdc4fb8a04a1f3fff1fa07e998e86f7f7a27ae3",
+    "role": "cozinha"
+  },
+  {
+    "name": "consumidor",
+    "email": "consumidor@afterlife.com",
+    "password": "a665a45920422f9d417e4867efdc4fb8a04a1f3fff1fa07e998e86f7f7a27ae3",
+    "role": "consumidor"
+  }
+]
