@@ -11,7 +11,7 @@ export default function Consumidor() {
   const [ultimaSenha, setUltimaSenha] = useState("");
 
   async function lerEncomendasActivas() {
-    const response = await fetch("http://localhost:3000/encomendas");
+    const response = await fetch(`${import.meta.env.VITE_API_URL}/encomendas`);
     const data = await response.json();
 
     const activas = data.encomendas.filter(
@@ -22,7 +22,7 @@ export default function Consumidor() {
 
   useEffect(() => {
     async function carregarPratos() {
-      const response = await fetch("http://localhost:3000/pratos");
+      const response = await fetch(`${import.meta.env.VITE_API_URL}/pratos`);
       const data = await response.json();
       setPratos(data.pratos);
     }
@@ -61,7 +61,7 @@ export default function Consumidor() {
       estado: "pendente",
     };
 
-    const response = await fetch("http://localhost:3000/encomendas", {
+    const response = await fetch(`${import.meta.env.VITE_API_URL}/encomendas`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(novaEncomenda),

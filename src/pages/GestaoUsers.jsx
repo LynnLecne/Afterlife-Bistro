@@ -8,7 +8,7 @@ export default function GestaoUsers() {
 
   async function carregarUtilizadores() {
     try {
-      const response = await fetch("http://localhost:3000/users");
+      const response = await fetch(`${import.meta.env.VITE_API_URL}/users`);
       const data = await response.json();
       setUtilizadores(data.users);
     } catch (err) {
@@ -22,7 +22,7 @@ export default function GestaoUsers() {
 
   // para alterar o role dos utilizadores (PUT)
   async function alterarRole(email, novoRole) {
-    const response = await fetch(`http://localhost:3000/users/${email}`, {
+    const response = await fetch(`${import.meta.env.VITE_API_URL}/users/${email}`, {
       method: "PUT",
       headers: {
         "Content-Type": "application/json",
@@ -40,7 +40,7 @@ export default function GestaoUsers() {
     if (!emailParaApagar) return;
 
     const response = await fetch(
-      `http://localhost:3000/users/${emailParaApagar}`,
+      `${import.meta.env.VITE_API_URL}/users/${emailParaApagar}`,
       {
         method: "DELETE",
       },

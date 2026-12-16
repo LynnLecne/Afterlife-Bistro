@@ -8,7 +8,7 @@ export default function Cozinha() {
 
   // buscar todas as encomendas da API (GET)
   async function lerEncomendas() {
-    const response = await fetch("http://localhost:3000/encomendas");
+    const response = await fetch(`${import.meta.env.VITE_API_URL}/encomendas`);
     const data = await response.json();
     setEncomendas(data.encomendas);
   }
@@ -19,7 +19,7 @@ export default function Cozinha() {
 
   // actualizar o estado da encomenda na API (PUT)
   async function actualizarEstado(id, novoEstado) {
-    const response = await fetch(`http://localhost:3000/encomendas/${id}`, {
+    const response = await fetch(`${import.meta.env.VITE_API_URL}/encomendas/${id}`, {
       method: "PUT",
       headers: {
         "Content-Type": "application/json",

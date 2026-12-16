@@ -7,7 +7,7 @@ export default function Gestor() {
   // ler os utilizadores registados (GET)
   async function lerUtilizadores() {
     try {
-      const response = await fetch("http://localhost:3000/users");
+      const response = await fetch(`${import.meta.env.VITE_API_URL}/users`);
       const data = await response.json();
       setUtilizadores(data.users);
     } catch (err) {
@@ -21,7 +21,7 @@ export default function Gestor() {
 
   // alterar o role de um utilizador (PUT)
   async function alterarRole(email, novoRole) {
-    const response = await fetch(`http://localhost:3000/users/${email}`, {
+    const response = await fetch(`${import.meta.env.VITE_API_URL}/users/${email}`, {
       method: "PUT",
       headers: {
         "Content-Type": "application/json",
@@ -42,7 +42,7 @@ export default function Gestor() {
     const formData = new FormData(event.target);
 
     try {
-      const response = await fetch("http://localhost:3000/pratos", {
+      const response = await fetch(`${import.meta.env.VITE_API_URL}/pratos`, {
         method: "POST",
         body: formData,
       });

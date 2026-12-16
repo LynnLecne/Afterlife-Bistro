@@ -25,7 +25,7 @@ export default function ShowtimeModal({ onClose }) {
       estado: "pendente",
     };
 
-    const response = await fetch("http://localhost:3000/encomendas", {
+    const response = await fetch(`${import.meta.env.VITE_API_URL}/encomendas`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(novaEncomenda),
@@ -65,7 +65,7 @@ export default function ShowtimeModal({ onClose }) {
           <div className="form-grid modal-grid">
             <div>
               <img
-                src="http://localhost:3000/beetlejuice-tray.png"
+                src={`${import.meta.env.VITE_API_URL}/beetlejuice-tray.png`}
                 alt="Beetlejuice com bandeja"
                 className="modal-img"
                 onError={(e) => {

@@ -3,7 +3,7 @@ export default function PratoCard({ prato, onAdicionar }) {
   <>
     <div className="card">
       <img
-        src={`http://localhost:3000/${prato.image}`}
+        src={`${import.meta.env.VITE_API_URL}/${prato.image}`}
         alt={prato.name}
         className="prato-img"
         onError={(e) => {

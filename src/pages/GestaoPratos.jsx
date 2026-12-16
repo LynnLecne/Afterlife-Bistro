@@ -9,7 +9,7 @@ export default function GestaoPratos() {
   // buscar lista actual de pratos à API (GET)
   async function lerPratos() {
     try {
-      const response = await fetch("http://localhost:3000/pratos");
+      const response = await fetch(`${import.meta.env.VITE_API_URL}/pratos`);
       const data = await response.json();
       setPratos(data.pratos);
     } catch (err) {
@@ -29,7 +29,7 @@ export default function GestaoPratos() {
     const formData = new FormData(event.target);
 
     try {
-      const response = await fetch("http://localhost:3000/pratos", {
+      const response = await fetch(`${import.meta.env.VITE_API_URL}/pratos`, {
         method: "POST",
         body: formData,
       });
@@ -51,7 +51,7 @@ export default function GestaoPratos() {
     if (!id) return;
 
     const response = await fetch(
-      `http://localhost:3000/pratos/${id}`,
+      `${import.meta.env.VITE_API_URL}/pratos/${id}`,
       {
         method: "DELETE",
       }
