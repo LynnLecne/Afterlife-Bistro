@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import EncomendaCard from "../components/EncomendaCard";
 
 export default function Cozinha() {
   const [encomendas, setEncomendas] = useState([]);
@@ -63,48 +64,9 @@ export default function Cozinha() {
       ) : (
         <div className="grid">
           {pedidosVisiveis.map((encomenda) => (
-            <div
-              key={encomenda.id}
-              className={`card card-pedido ${classeEstado(encomenda.estado)}`}
-            >
-              <h3>Cliente: {encomenda.cliente}</h3>
-
-              <p className="pedido-estado-linha">
-                <strong>Estado:</strong>{" "}
-                <span className="estado-badge">{encomenda.estado}</span>
-              </p>
-
-              <ul className="pedido-itens">
-                {encomenda.items.map((item, index) => (
-                  <li key={index}>{item}</li>
-                ))}
-              </ul>
-
-              <div className="pedido-acoes">
-                <button
-                  type="button"
-                  className="btn-showtime"
-                  onClick={() => actualizarEstado(encomenda.id, "em confecção")}
-                  disabled={
-                    encomenda.estado === "em confecção" || encomenda.estado === "entregue"
-                  }
-                >
-                  It's Showtime! (Em confecção)
-                </button>
-
-                <button
-                  type="button"
-                  className="btn-showtime btn-entregar"
-                  onClick={() => actualizarEstado(encomenda.id, "entregue")}
-                  disabled={encomenda.estado === "entregue"}
-                >
-                  {encomenda.estado === "entregue"
-                    ? "A enviar para o Mundo dos Vivos..."
-                    : "Enviado para o Mundo dos Vivos! (Entregue)"}
-                </button>
-              </div>
-            </div>
+          <EncomendaCard key={encomenda.id} encomenda={encomenda} onMudarEstado={actualizarEstado} />
           ))}
+
         </div>
       )}
     </div>

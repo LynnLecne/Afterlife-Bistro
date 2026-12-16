@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import Modal from "../components/Modal";
 
 export default function GestaoPratos() {
   const [error, setError] = useState(null);
@@ -87,31 +88,16 @@ export default function GestaoPratos() {
 
       {/* modal para confirmar a remoção do prato */}
       {pratoParaApagar && (
-        <div className="modal-overlay">
-          <div className="card modal-confirm modal-perigo">
-            <h2 className="modal-titulo">Banir Prato?</h2>
-            <p className="modal-texto">
-              Tens a certeza que queres remover <strong>{pratoParaApagar.name}</strong> do menu?
-            </p>
-            <div className="modal-acoes-centro">
-              <button
-                type="button"
-                className="btn-showtime btn-confirm-apagar"
-                onClick={() => confirmarApagarPrato(pratoParaApagar.id)}
-              >
-                Sim, Apagar
-              </button>
-              <button
-                type="button"
-                className="btn-fugir"
-                onClick={() => setPratoParaApagar(null)}
-              >
-                Cancelar
-              </button>
-            </div>
-          </div>
-        </div>
+        <Modal
+          titulo="Banir Prato?"
+          mensagem={`Tens a certeza que queres remover ${pratoParaApagar.name} do menu?`}
+          textoConfirmar="Sim, Apagar"
+          perigo
+          onConfirmar={() => confirmarApagarPrato(pratoParaApagar.id)}
+          onCancelar={() => setPratoParaApagar(null)}
+        />
       )}
+
 
       {/* form para adicionar pratos novos */}
       <div className="form-box form-box-largo">

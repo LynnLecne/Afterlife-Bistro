@@ -1,5 +1,7 @@
 import { Outlet } from "react-router-dom";
 import Header from "../components/Header";
+import Footer from "../components/Footer";
+
 
 export default function FrontOffice() {
   return (
@@ -11,10 +13,7 @@ export default function FrontOffice() {
         <Outlet />
       </main>
 
-      <div className="faixa"></div>
-      <footer>
-        Afterlife Bistro
-      </footer>
+      <Footer />
     </>
   );
 }

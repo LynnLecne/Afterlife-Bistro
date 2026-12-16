@@ -79,7 +79,7 @@ export default function ShowtimeModal({ onClose }) {
               <p className="modal-texto">A iguaria favorita do chefe, servida diretamente da Sala de Espera.</p>
               <p className="modal-preco">999.99 € <span>(ou a tua Alma 💀)</span></p>
 
-              <div className="modal-acoes">
+              <div className="modal-accoes">
                 <button
                   type="button"
                   className="btn-showtime"

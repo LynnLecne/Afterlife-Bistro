@@ -1,5 +1,6 @@
 import { useState, useEffect } from "react";
 import { useAuth } from "../auth/AuthContext";
+import Modal from "../components/Modal";
 
 export default function GestaoUsers() {
   const { user: userLogado } = useAuth();
@@ -62,30 +63,14 @@ export default function GestaoUsers() {
 
       {/* modal de confirmação antes de apagar */}
       {userParaApagar && (
-        <div className="modal-overlay">
-          <div className="card modal-confirm modal-perigo">
-            <h2 className="modal-titulo">Banir Alma?</h2>
-            <p className="modal-texto">
-              Tens a certeza que queres apagar a conta de <strong>{userParaApagar.name}</strong> ({userParaApagar.email})?
-            </p>
-            <div className="modal-acoes-centro">
-              <button
-                type="button"
-                className="btn-showtime btn-confirm-apagar"
-                onClick={() => confirmarApagarUser(userParaApagar.email)}
-              >
-                Sim, Apagar
-              </button>
-              <button
-                type="button"
-                className="btn-fugir"
-                onClick={() => setUserParaApagar(null)}
-              >
-                Cancelar
-              </button>
-            </div>
-          </div>
-        </div>
+        <Modal
+          titulo="Banir Alma?"
+          mensagem={`Tens a certeza que queres apagar a conta de ${userParaApagar.name}?`}
+          textoConfirmar="Sim, Apagar"
+          perigo
+          onConfirmar={() => confirmarApagarUser(userParaApagar.email)}
+          onCancelar={() => setUserParaApagar(null)}
+        />
       )}
 
       <div className="tabela-wrapper">

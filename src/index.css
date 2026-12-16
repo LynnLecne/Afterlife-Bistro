@@ -418,7 +418,7 @@ footer {
   display: block;
 }
 
-.modal-acoes {
+.modal-accoes {
   display: flex;
   align-items: center;
   gap: 12px;
@@ -427,7 +427,7 @@ footer {
  
 }
 
-.modal-acoes .btn-showtime {
+.modal-accoes .btn-showtime {
   width: auto;
   margin-top: 0;
 
@@ -471,14 +471,14 @@ footer {
   color: var(--rosa);
 }
 
-.modal-acoes-centro {
+.modal-accoes-centro {
   display: flex;
   gap: 12px;
   justify-content: center;
   margin-top: 20px;
 }
 
-.modal-acoes-centro .btn-showtime {
+.modal-accoes-centro .btn-showtime {
   margin-top: 0;
 }
 
@@ -649,18 +649,18 @@ footer {
   color: var(--osso);
 }
 
-.pedido-acoes {
+.pedido-accoes {
   display: flex;
   flex-direction: column;
   gap: 8px;
   margin-top: 16px;
 }
 
-.pedido-acoes .btn-showtime {
+.pedido-accoes .btn-showtime {
   margin-top: 0;
 }
 
-.pedido-acoes .btn-showtime:disabled {
+.pedido-accoes .btn-showtime:disabled {
   opacity: 0.45;
   cursor: not-allowed;
   transform: none;
@@ -854,4 +854,139 @@ footer {
 .btn-link {
   display: inline-block;
   text-decoration: none;
+}
+
+/* Layout & Navegação BackOffice */
+.backoffice-layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.backoffice-nav {
+  background-color: var(--preto);
+  border-bottom: 4px solid var(--rosa);
+  padding: 14px 28px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  box-shadow: 0 4px 20px rgba(255, 79, 163, 0.25);
+}
+
+.backoffice-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.backoffice-logo {
+  font-size: 28px;
+}
+
+.backoffice-titulo {
+  font-size: 28px;
+  letter-spacing: 1px;
+}
+
+.backoffice-subtitulo {
+  display: block;
+  font-size: 13px;
+  color: var(--rosa);
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.nav-links.backoffice-links {
+  margin-top: 0;
+}
+
+.nav-links a.link-vista-cliente {
+  border-color: var(--rosa);
+}
+
+.backoffice-main {
+  flex: 1;
+  width: 100%;
+  padding-top: 32px;
+}
+
+footer.backoffice-footer {
+  font-size: 18px;
+  padding: 16px;
+  color: #888;
+}
+
+/* Header Horizontal Compacto */
+header.header-compacto {
+  max-width: 1220px;
+  margin: 0 auto;
+  padding: 18px 20px 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.header-brand {
+  text-align: left;
+}
+
+.header-compacto h1 {
+  font-size: clamp(34px, 4.5vw, 52px);
+  line-height: 1;
+}
+
+.header-compacto .header-brand p {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-style: italic;
+  font-size: 16px;
+  color: #e2d4ff;
+  margin: 4px 0 0;
+}
+
+.header-compacto .nav-links {
+  margin-top: 0;
+}
+
+/* Letreiro mais compacto para caber à direita */
+.header-compacto .letreiro-betelgeuse {
+  margin-top: 0;
+  padding: 8px 18px;
+  border-width: 3px;
+}
+
+.header-compacto .letreiro-titulo {
+  font-size: 22px;
+  letter-spacing: 2px;
+}
+
+.header-compacto .letreiro-setas {
+  font-size: 11px;
+  letter-spacing: 4px;
+  margin-top: 2px;
+}
+
+.header-compacto .letreiro-contador {
+  font-size: 11px;
+  margin-top: 2px;
+}
+
+/* Ajuste opcional na faixa às riscas para poupar mais espaço vertical */
+.faixa {
+  height: 14px;
+  margin: 12px 0 20px;
+}
+
+@media (max-width: 900px) {
+  header.header-compacto {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .header-brand {
+    text-align: center;
+  }
 }

@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import { useAuth } from "../auth/AuthContext";
-import PratoCard from "../components/PratoCard";
+import MenuCard from "../components/MenuCard";
+import Carrinho from "../components/Carrinho";
 
 export default function Consumidor() {
   const { user } = useAuth();
@@ -128,81 +129,34 @@ export default function Consumidor() {
 
       <div className="menu-layout">
         <div>
-          <h2 className="menu-titulo-topo">Entradas</h2>
-          <div className="grid">
-            {entradas.map((prato) => (
-              <PratoCard
-                key={prato.id}
-                prato={prato}
-                onAdicionar={adicionarAoPedido}
-              />
-            ))}
-          </div>
+          <MenuCard
+            titulo="Entradas"
+            pratos={entradas}
+            onAdicionar={adicionarAoPedido}
+          />
 
-          <h2>Prato Principal</h2>
-          <div className="grid">
-            {principais.map((prato) => (
-              <PratoCard
-                key={prato.id}
-                prato={prato}
-                onAdicionar={adicionarAoPedido}
-              />
-            ))}
-          </div>
+          <MenuCard
+            titulo="Prato Principal"
+            pratos={principais}
+            onAdicionar={adicionarAoPedido}
+          />
 
-          <h2>Sobremesas</h2>
-          <div className="grid">
-            {sobremesas.map((prato) => (
-              <PratoCard
-                key={prato.id}
-                prato={prato}
-                onAdicionar={adicionarAoPedido}
-              />
-            ))}
-          </div>
+          <MenuCard
+            titulo="Sobremesas"
+            pratos={sobremesas}
+            onAdicionar={adicionarAoPedido}
+          />
         </div>
 
         {/* carrinho sempre visível (sticky) */}
-        <aside className="carrinho-sticky">
-          <h2>Novo Pedido ({user?.name})</h2>
+        <Carrinho
+          clienteNome={user?.name}
+          itens={carrinho}
+          total={totalPedido}
+          onRemover={removerDoPedido}
+          onConfirmar={finalizarEncomenda}
+        />
 
-          {carrinho.length === 0 ? (
-            <p className="carrinho-vazio">
-              Ainda não selecionaste nenhum item do menu.
-            </p>
-          ) : (
-            <>
-              <ul className="carrinho-lista">
-                {carrinho.map((item, index) => (
-                  <li key={index} className="carrinho-item">
-                    <span>
-                      {item.name} - <strong>{Number(item.price).toFixed(2)} €</strong>
-                    </span>
-                    <button
-                      type="button"
-                      className="btn-remover-item"
-                      onClick={() => removerDoPedido(index)}
-                    >
-                      X
-                    </button>
-                  </li>
-                ))}
-              </ul>
-
-              <p className="carrinho-total">
-                Total: <strong>{totalPedido.toFixed(2)} €</strong>
-              </p>
-
-              <button
-                type="button"
-                className="btn-showtime btn-largura-total"
-                onClick={finalizarEncomenda}
-              >
-                Confirmar Encomenda
-              </button>
-            </>
-          )}
-        </aside>
       </div>
     </div>
   </>
