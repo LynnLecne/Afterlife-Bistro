@@ -12,7 +12,7 @@ import Consumidor from "./pages/Consumidor";
 import Cozinha from "./pages/Cozinha";
 
 const routes = createBrowserRouter([
-  // 1. Layout Público e do Consumidor (FrontOffice)
+  // layout FrontOffice
   {
     path: "/",
     element: <FrontOffice />,
@@ -28,7 +28,7 @@ const routes = createBrowserRouter([
     ],
   },
 
-  // 2. Layout Administrativo e Cozinha (BackOffice)
+  // layout BackOffice
   {
     element: <BackOffice />,
     children: [
@@ -46,7 +46,7 @@ const routes = createBrowserRouter([
     ],
   },
 
-  // 3. Página 404 Isolada
+  // 404
   { path: "*", element: <NotFound /> },
 ]);
 
